@@ -1,0 +1,2 @@
+# Architecture
+index.html (wrapper Supabase + srcdoc gốc) → tab adapter → modules/hanzi-writing/writing.js + writing.css → Hanzi Writer 3.7.3 + Hanzi Writer Data 2.0.1 (jsDelivr). Kho từ truyền qua adapter; ghi dữ liệu riêng key cn_hanzi_handwriting_v1 bằng appStorage theo tài khoản. Không đổi schema Supabase. Cache shell và tài nguyên nét đã tải. Không đóng gói thư viện upstream do môi trường không truy cập CDN; lần đầu cần Internet. License upstream: MIT (https://github.com/chanind/hanzi-writer), Arphic Public License (https://github.com/chanind/hanzi-writer-data).
